@@ -2,6 +2,13 @@
 
 This file lists the changes since version 2.0.0. Version 1.x (Vue 2) is on the `1x` branch.
 
+## Unreleased
+
+### Changed
+
+- Development and releases now use Node.js 26 by default.
+- We updated the development dependencies to their latest versions.
+
 ## 2.0.0
 
 Version 2.0.0 works without Vue, so it works in a Vue 3 app. Your listeners on `window.intercepted` keep working.
